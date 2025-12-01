@@ -1,0 +1,76 @@
+<!doctype html>
+<!-- This will be my cheetsheet for html/css elements -->
+<html lang="en-US">
+    <head>
+        <meta charset="utf-8"/>
+        <title> Matthew Ninu - HTML/CSS Concepts Cheetsheet</title>
+        <link href="styles.css" rel="stylesheet" />
+    </head>
+    <body>
+            <nav class="header">
+                <ul>
+                    <li><a href="#htmlstartertable">Starting an HTML Document</a></li>
+                    <li><a href="#customfontstable">Custom Fonts in CSS</a></li>
+                    <li><a href="#box-model">Box Model Diagram</a></li>
+                </ul>
+            </nav>
+        <!-- This is the table for explaining what the start of an html document should look like-->
+         <p>I keep forgetting what would be at the very beginning of an HTML document, so this is just a refresher.</p>
+        <div>
+        <table id="htmlstartertable">
+            <caption>Setting up the HTML document</caption>
+            <thead>
+                <tr>
+                    <th scope="col" colspan="2">Starting HTML Tags</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th scope="col">Tag</th>
+                    <th scope="col">Explanation</th>
+                </tr>
+                    <tr>
+                        <th scope="row">&lt;!doctype html&gt;</th>
+                        <td>This tag should be at the top of the document.  It notifies the browser as to what kind of file is being loaded</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">&lt;html&gt;</th>
+                        <td>This is known as the "root element".  All other elements within the html document will go within this element</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">&lt;head&gt;</th>
+                        <td>This tag explains the metadata of the document; information such as title, scripts, and stylesheets will be contained within this tag</td>
+                    </tr>
+                </tbody>
+        </table>
+        <!-- This table is a refresher on how to make use of custom fonts in CSS-->
+        <table id="customfontstable">
+            <caption>custom fonts in CSS</caption>
+            <thead>
+                <tr>
+                    <th scope="col" colspan="2">Syntax to use for custom fonts</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th scope="row">Importing from a URL</th>
+                    <td>Example: &lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;
+                                &lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;
+                                &lt;link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"&gt;
+                                This information will go into the head of the HTML document.  For the css document, simply use font-family: 'Font Name' to use the font.
+                                </td>
+                </tr>
+                <tr>
+                    <th scop="row">Importing from a local file</th>
+                    <td>Example: at the top of the css cocument, type @font-face { font-family: '[Font Name]' src:url('[font_filename.ttf] format('truetype')')}.  Then you should be free to use the imported font </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+        <!-- This is an image of the box model diagram-->
+        <div id="box-model">
+        <h1>Box Model Diagram</h1>
+        <img class="box-model" src="box-model.jpg" alt="a diagram of the css box model" />
+        </div>
+        </body>
+</html>
